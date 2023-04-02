@@ -4,11 +4,11 @@ The time has arrived for Flow Control! This is really how Mirrior differs from o
 
 ## Flow Controllers
 
-To control the flow of the program, use the characters `/`, `\`, `|`, `_`, `}`, `{`, `]`, `[`, `!`, and `;`.
+To control the flow of the program, use the characters `/` `\` `|` `_` `}` `{` `]` `[` `!` `;`
 
 ### Reflection
 
-The first four controllers; `/`, `\`, `|`, and `_` are the simplest to understand. They reflect in the direction that it would appear to reflect to. For example, this program will print out `Hello World`:
+The first four controllers; `/` `\` `|` `_` are the simplest to understand. They reflect in the direction that it would appear to reflect to. For example, this program will print out `Hello World`:
 
 ```c
 \           / "Hello World" : \
@@ -39,9 +39,9 @@ Again, note the multiple `;` (end sig) commands ending each of the splits.
 
 ### Extra
 
-The last few flow commands are easy, `!` and `;`. The `;` command ends the current flow/signal. The `!` command skips the next command, *sometimes*.  
+The last few flow commands are easy, `!` and `;`. The `;` command ends the current flow/signal while the `!` command skips the next command.
 
-To explain this further, it only skips **ONE** non-space character. What this means is that `! :` will not print, but `! @in` will raise an error. It raises an error because only the `@` is skipped, not the entire function call.
+Note: The `!` command will also skip entire functions as well as full strings.
 
 ## For Loop Construct
 
