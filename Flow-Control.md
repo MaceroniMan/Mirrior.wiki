@@ -22,7 +22,7 @@ Another note is that the `|` and `_` act as a blank space when the flow comes at
 
 ### Merging
 
-The next two flow controllers; `}` and `{` will take the signal coming from any direction and change it to direction right or left respectively.
+The next two flow controllers; `}` and `{` will take the signal coming from any direction and change it to direction right and left respectively.
 
 ### Splitting
 
@@ -45,4 +45,11 @@ Note: The `!` command will also skip entire functions as well as full strings.
 
 ## For Loop Construct
 
-There is no special syntax for `for` loops in Mirrior, but using flow control mechanics there is ways to create them.
+There is no special syntax for `for` loops in Mirrior, but using flow control mechanics there are ways to create them. The simplest For Loop Construct is as follows:
+
+```c
+\                   ;     
+\ 0 i= } i? 40 =! \ /
+
+       \ +i :$ ?i /
+```
