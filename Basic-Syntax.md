@@ -27,6 +27,18 @@ Take for instance, this simple math problem `2 - 1 = 1`. If Mirrior used the nor
 
 Reverse Stack Notation allows most functions that use more than one argument to pop the first item off, then the second item, but then it reverses the order of those items. So `2 1 -` would evaluate to 1, allowing for more readable programming.
 
+# Types
+
+Mirrior is a **not** type-safe language, meaning that the variables can change their value type whenever. In Mirrior there are two types, `number` and `string`.
+
+## Number
+
+The number type is semi-complex. Numbers can be added in different forms, such as `1`, `-1`, `-1.0`, `1.00`, `1e-1`, `1e100`. However all numbers will evaluate and print out what other languages call `floats`.
+
+## String
+
+Strings are simple, use `"` to open and `"` to close the string.
+
 # User Input
 
 Keeping the theme of slow starting, here is a simple program that takes user input and displays it back to the user:
@@ -51,8 +63,8 @@ The valid Mirrior functions are shown below:
 | `@out`         |      | `string`  | Displays the top item of the stack to the user with no newline **Does not pop item** |
 | `@in`          |      |           | Gets user input, the preforms auto-type conversion to a `string`, `float` or `int` and pushes to stack |
 | `@copy`        | `&`  | `string`  | Duplicates the top item in the stack, back to the stack |
-| `@add`         | `+`  | `int or string`, `int or string`  | Pops the top 2 items from stack, adds them together using Python's `+`, then pushes the result |
-| `@subtract`    | `-`  | `int`, `int`  | Pops the top 2 items from stack, subtracts them using Python's `-`, then pushes the result |
-| `@multiply`    | `*`  | `int or string`, `int`  | Pops the top 2 items from stack, multiplies them together using Python's `*`, then pushes the result |
-| `@divide`      | `%`  | `int`, `int`  | Pops the top 2 items from stack, divides them using Python's `/`, then pushes the result |
-| `@mod`         |      | `int`, `int`  | Pops the top 2 items from stack, modulus them using Python's `%`, then pushes the result |
+| `@add`         | `+`  | `num or string`, `int or string`  | Pops the top 2 items from stack, adds them together using Python's `+`, then pushes the result |
+| `@subtract`    | `-`  | `num`, `num`  | Pops the top 2 items from stack, subtracts them using Python's `-`, then pushes the result |
+| `@multiply`    | `*`  | `num or string`, `num`  | Pops the top 2 items from stack, multiplies them together using Python's `*`, then pushes the result |
+| `@divide`      | `%`  | `num`, `num`  | Pops the top 2 items from stack, divides them using Python's `/`, then pushes the result |
+| `@mod`         |      | `num`, `num`  | Pops the top 2 items from stack, modulus them using Python's `%`, then pushes the result |
