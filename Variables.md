@@ -28,3 +28,12 @@ Variables in Mirrior can be incremented and decremented very easily, to incremen
 
 Note: Only `number` types can be decremented and incremented.
 
+```python
+10 i= i- i? : ;
+```
+This snippet will print `9.0`.
+```python
+10 i= i+ i? : ;
+```
+While this snippet will print `11.0`.
+
