@@ -1,6 +1,6 @@
 # Basic Syntax
 
-Mirrior has a 2D stack based coding syntax. All of the actions - save flow commands - can be handled with functions, but some have special commands that are a single commands.
+Mirrior has a 2D stack based coding syntax. All of the actions - except flow commands and static values (such as strings defined before runtime) - can be handled with functions, but some have special commands that are a single characters.
 
 # Hello World
 
@@ -11,13 +11,13 @@ A simple 'Hello World' program can be accomplished as so:
 
 ## Breakdown
 
-Everything in Mirrior is a command, some are multiple characters long. In this case, `"` opens a string and then `"` closes it. When a string is closed, it gets pushed to the top of the stack. The `:` command pops the top item from the stack and prints it to a screen, followed by a newline. Then the `;` command ends the current 'signal'. Every program must have at least one `;` command in it.
+Everything in Mirrior is a command, some are just multiple characters long. In this case, `"` opens a string and then `"` closes it. When a string is closed, it gets pushed to the top of the stack. The `:` command pops the top item from the stack and prints it to a screen, followed by a newline. Then the `;` command ends the current 'signal'. Every program must have at least one `;` command in it.
 
 ## The Stack
 
 What the heck is the stack??  
 
-The stack (in this context) is a very large list that is a first-in last-out type of stack. When the program pushes something to the stack, it gets added to the top of the stack. And when the program pops from the stack, it will grab the top item off the stack and uses that value.  
+The stack (in this context) is a very large list that is first-in last-out. When the program pushes something to the stack, it is added to the top of the stack. And when the program pops from the stack, it will grab the top item off the stack and uses that value.
 
 ### Reverse Stack Notation
 
@@ -25,7 +25,7 @@ Reverse Stack Notation or RSN is a way for function that need to grab more than 
 
 Take for instance, this simple math problem `2 - 1 = 1`. If Mirrior used the normal way of using the stack this script `2 1 -` would not produce 1, it would produce -1. This is because in normal stack it would pop the first item off, then the second, and use those numbers *in that order* causing the math to be evaluated like `1 - 2 = -1`.  
 
-Reverse Stack Notation allows most functions that use more than one argument to pop the first item off, then the second item, but then it reverses the order of those items. So `2 1 -` would evaluate to 1, allowing for more readable programming.
+Reverse Stack Notation allows most functions that use more than one argument to pop the first item off, then the second item, then reverses the order of those items. So `2 1 -` would evaluate to 1, allowing for more readable (and concise) programming.
 
 # Types
 
