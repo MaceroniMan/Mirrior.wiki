@@ -68,3 +68,10 @@ The valid Mirrior functions are shown below:
 | `@multiply`    | `*`  | `num or string`, `num`  | Pops the top 2 items from stack, multiplies them together using Python's `*`, then pushes the result |
 | `@divide`      | `%`  | `num`, `num`  | Pops the top 2 items from stack, divides them using Python's `/`, then pushes the result |
 | `@mod`         |      | `num`, `num`  | Pops the top 2 items from stack, modulus them using Python's `%`, then pushes the result |
+| `@shiftright`  | `)`  | `num`     | Will shift the top x items of the stack one element to the right (seem more later) |
+| `@shiftleft`   | `(`  | `num`     | Will shift the top x items of the stack one element to the left (seem more later) |
+| `@length`      |      |           | Will append the length of the stack (not counting the new value) to the stack |
+| `@randint`     |      | `num`, `num`  | Pops the top 2 items from stack and generates a random number using the parameters for the upper and lower bounds |
+| `@del`         |      | `any`  | Will delete the top element of the list |
+| `@str`         | `$`  | `any`  | Will pop the top element of the list, turn it into a string and push it back to the stack |
+| `@num`         |      | `any`  | Will pop the top element of the list, turn in into a number and push it back to the stack |
