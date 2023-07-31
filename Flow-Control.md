@@ -18,7 +18,7 @@ The first four controllers; `/` `\` `|` `_` are the simplest to understand. They
 
 This is a good time to mention that spaces *do matter in the execution of the program.*  
 
-Another note is that the `|` and `_` act as a blank space when the flow comes at them from the direction perpendicular to the way the mirror is reflecting. For example if the flow is going to the right, then `_` will act as a blank space.
+Another note is that the `|` and `_` act as a blank space when the flow comes at them from the direction parallel to the way the mirror is reflecting. For example if the flow is going to the right, then `_` will act as a blank space.
 
 ### Merging
 
